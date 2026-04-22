@@ -1,0 +1,26 @@
+[
+  {
+    "userId": "user_1776795050583_d4l2ec",
+    "title": "Resume – 4/21/2026",
+    "generatedContent": "# Madhu Gundluri\n**JavaScript Developer**  \nmadhugundluri2704@gmail.com | Location\n\n## Professional Summary\nDetail-oriented JavaScript Developer with a strong foundation in web development and a passion for building efficient and scalable applications. Proven ability to collaborate in team environments and deliver high-quality projects on time.\n\n## Skills\n- **Languages:** JavaScript\n- **Frameworks & Libraries:** [Add relevant frameworks if applicable]\n- **Tools & Platforms:** [Add relevant tools if applicable]\n- **Concepts:** Web Development, Application Design\n\n## Projects\n### Hi Project\n- Developed a user-friendly web application that enhanced user engagement through interactive features and responsive design.\n- Technologies: JavaScript, [additional relevant technologies]\n\n### [Project Name]\n- [Bullet point describing another relevant project]\n- Technologies: [tech used]\n\n## Education\nBachelor's Degree in Computer Science  \n[University Name], [Location]",
+    "completionPercentage": 100,
+    "_id": "resume_1776796084242_qevida",
+    "createdAt": "2026-04-21T18:28:04.242Z"
+  },
+  {
+    "userId": "user_1776795050583_d4l2ec",
+    "title": "Resume – 4/22/2026",
+    "generatedContent": "# SQ\n**Email:** sath@gmail.com\n\n## Professional Summary\nHighly motivated and detail-oriented Software Developer with a focus on building scalable web applications and efficient system designs. Skilled in full-stack development and committed to writing clean, maintainable code. Proven ability to take projects from initial concept through to deployment (SDA), ensuring all technical requirements and user needs are met. Seeking to leverage technical expertise in a Software Development (SD) role to contribute to innovative projects and organizational growth.\n\n## Skills\n*   **Web Engineering (WE):** Front-end and Back-end development, HTML5, CSS3, JavaScript.\n*   **Software Development:** System design, API integration, and version control (Git).\n*   **Problem Solving:** Debugging complex codebases and optimizing system performance.\n*   **Agile Methodologies:** Experience working in sprint-based environments and collaborative team structures.\n\n## Projects\n### System Data Application (SDA)\n*   Developed a comprehensive data management application designed to streamline internal workflows and improve data retrieval speeds.\n*   Implemented a responsive user interface using modern web frameworks, enhancing the user experience for cross-platform stakeholders.\n*   Integrated secure authentication protocols to ensure data integrity and user privacy.\n*   Optimized backend queries, resulting in a 20% increase in application performance during peak usage.\n\n## Education\n**Bachelor of Science in Computer Science** (or related field)\n*University Name*, Location\n*   Relevant Coursework: Data Structures, Algorithms, Software Engineering, Web Development.",
+    "completionPercentage": 100,
+    "_id": "resume_1776834974682_ryqi2v",
+    "createdAt": "2026-04-22T05:16:14.682Z"
+  },
+  {
+    "userId": "user_1776835020401_rnmw4n",
+    "title": "Resume – 4/22/2026",
+    "generatedContent": "# Kodi\n**Email:** kodii@gmail.com | **LinkedIn:** [Link] | **GitHub:** [Link]\n\n## Professional Summary\nDetail-oriented Software Developer with a strong foundation in JavaScript and a passion for building intuitive, AI-driven web applications. Demonstrated expertise in full-stack development through the creation of an automated resume-building platform. Proven ability to solve complex technical problems and deliver user-centric digital solutions.\n\n## Skills\n*   **Languages:** JavaScript (ES6+), HTML5, CSS3\n*   **Frameworks & Libraries:** Node.js, React.js (or relevant JS framework)\n*   **Tools & Technologies:** Git, GitHub, REST APIs, AI Prompt Engineering, Webpack\n*   **Soft Skills:** Problem-solving, Technical Writing, Agile Methodology\n\n## Projects\n### AI Resume Builder\n*   Designed and developed a full-stack web application that automates the resume creation process using artificial intelligence.\n*   Implemented core logic using **JavaScript** to handle dynamic user inputs and real-time content rendering.\n*   Integrated AI APIs to generate optimized professional summaries and bullet points based on specific job descriptions.\n*   Developed a clean, responsive UI to ensure a seamless user experience across mobile and desktop devices.\n*   Managed version control and deployment workflows to ensure high application uptime.\n\n## Education\n**[Degree Name, e.g., Bachelor of Science in Computer Science]**\n*[University Name], [City, State]*\n*Graduated: [Month, Year]*",
+    "completionPercentage": 100,
+    "_id": "resume_1776835147107_ny6zmk",
+    "createdAt": "2026-04-22T05:19:07.107Z"
+  }
+]

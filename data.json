@@ -1,0 +1,10 @@
+{
+  "profile": {
+    "name": "Madhu Gundluri",
+    "email": "madhugundluri2704@gmail.com",
+    "skills": "js",
+    "projects": "hi"
+  },
+  "jobDescription": "bye",
+  "resume": "# Madhu Gundluri\n**JavaScript Developer**  \nmadhugundluri2704@gmail.com | Location\n\n## Professional Summary\nDetail-oriented JavaScript Developer with a strong foundation in web development and a passion for building efficient and scalable applications. Proven ability to collaborate in team environments and deliver high-quality projects on time.\n\n## Skills\n- **Languages:** JavaScript\n- **Frameworks & Libraries:** [Add relevant frameworks if applicable]\n- **Tools & Platforms:** [Add relevant tools if applicable]\n- **Concepts:** Web Development, Application Design\n\n## Projects\n### Hi Project\n- Developed a user-friendly web application that enhanced user engagement through interactive features and responsive design.\n- Technologies: JavaScript, [additional relevant technologies]\n\n### [Project Name]\n- [Bullet point describing another relevant project]\n- Technologies: [tech used]\n\n## Education\nBachelor's Degree in Computer Science  \n[University Name], [Location]"
+}
